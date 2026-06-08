@@ -1,0 +1,509 @@
+[
+  {
+    "row": 3,
+    "leetcode_id": "Dineshorton",
+    "solved_stats": {
+      "easy": 12,
+      "medium": 38,
+      "hard": 12,
+      "total": 62
+    },
+    "current_rating": 0,
+    "contest_504": 0,
+    "contest_date_inferred": false
+  },
+  {
+    "row": 4,
+    "leetcode_id": "HEMA_CIT",
+    "solved_stats": {
+      "easy": 64,
+      "medium": 65,
+      "hard": 21,
+      "total": 150
+    },
+    "current_rating": 0,
+    "contest_504": 4,
+    "contest_date_inferred": true
+  },
+  {
+    "row": 5,
+    "leetcode_id": "Bellcit",
+    "solved_stats": {
+      "easy": 85,
+      "medium": 59,
+      "hard": 18,
+      "total": 162
+    },
+    "current_rating": 0,
+    "contest_504": 2,
+    "contest_date_inferred": true
+  },
+  {
+    "row": 6,
+    "leetcode_id": "mkgopi",
+    "solved_stats": {
+      "easy": 44,
+      "medium": 87,
+      "hard": 23,
+      "total": 154
+    },
+    "current_rating": 0,
+    "contest_504": 0,
+    "contest_date_inferred": false
+  },
+  {
+    "row": 7,
+    "leetcode_id": "rajaganesh784",
+    "solved_stats": {
+      "easy": 52,
+      "medium": 85,
+      "hard": 26,
+      "total": 163
+    },
+    "current_rating": 1500.0,
+    "contest_504": 0,
+    "contest_date_inferred": false
+  },
+  {
+    "row": 8,
+    "leetcode_id": "ddineshd",
+    "solved_stats": {
+      "easy": 101,
+      "medium": 33,
+      "hard": 8,
+      "total": 142
+    },
+    "current_rating": 0,
+    "contest_504": 1,
+    "contest_date_inferred": true
+  },
+  {
+    "row": 9,
+    "leetcode_id": "YMLy3bylqQ",
+    "solved_stats": {
+      "easy": 56,
+      "medium": 63,
+      "hard": 10,
+      "total": 129
+    },
+    "current_rating": 1500.0,
+    "contest_504": 1,
+    "contest_date_inferred": true
+  },
+  {
+    "row": 10,
+    "leetcode_id": "Nivetha_panneer",
+    "solved_stats": {
+      "easy": 73,
+      "medium": 42,
+      "hard": 11,
+      "total": 126
+    },
+    "current_rating": 0,
+    "contest_504": 0,
+    "contest_date_inferred": false
+  },
+  {
+    "row": 11,
+    "leetcode_id": "Saraswathy_1991",
+    "solved_stats": {
+      "easy": 73,
+      "medium": 46,
+      "hard": 14,
+      "total": 133
+    },
+    "current_rating": 0,
+    "contest_504": 0,
+    "contest_date_inferred": false
+  },
+  {
+    "row": 12,
+    "leetcode_id": "dharani_124",
+    "solved_stats": {
+      "easy": 56,
+      "medium": 63,
+      "hard": 10,
+      "total": 129
+    },
+    "current_rating": 0,
+    "contest_504": 0,
+    "contest_date_inferred": false
+  },
+  {
+    "row": 13,
+    "leetcode_id": "96cuHU808y",
+    "solved_stats": {
+      "easy": 80,
+      "medium": 72,
+      "hard": 22,
+      "total": 174
+    },
+    "current_rating": 1500.0,
+    "contest_504": 2,
+    "contest_date_inferred": true
+  },
+  {
+    "row": 14,
+    "leetcode_id": "Anju_Kirmi",
+    "solved_stats": {
+      "easy": 115,
+      "medium": 37,
+      "hard": 17,
+      "total": 169
+    },
+    "current_rating": 1500.0,
+    "contest_504": 3,
+    "contest_date_inferred": true
+  },
+  {
+    "row": 15,
+    "leetcode_id": "rajapriyas",
+    "solved_stats": {
+      "easy": 65,
+      "medium": 31,
+      "hard": 6,
+      "total": 102
+    },
+    "current_rating": 1500.0,
+    "contest_504": 1,
+    "contest_date_inferred": true
+  },
+  {
+    "row": 16,
+    "leetcode_id": "sakthivelv_cit",
+    "solved_stats": {
+      "easy": 33,
+      "medium": 60,
+      "hard": 22,
+      "total": 115
+    },
+    "current_rating": 0,
+    "contest_504": 1,
+    "contest_date_inferred": true
+  },
+  {
+    "row": 17,
+    "leetcode_id": "srigurubaghuvelad",
+    "solved_stats": {
+      "easy": 43,
+      "medium": 32,
+      "hard": 11,
+      "total": 86
+    },
+    "current_rating": 0,
+    "contest_504": 2,
+    "contest_date_inferred": true
+  },
+  {
+    "row": 18,
+    "leetcode_id": "3ZYx5j5JpR",
+    "solved_stats": {
+      "easy": 29,
+      "medium": 70,
+      "hard": 21,
+      "total": 120
+    },
+    "current_rating": 0,
+    "contest_504": 3,
+    "contest_date_inferred": true
+  },
+  {
+    "row": 19,
+    "leetcode_id": "vHuwUyzaG8",
+    "solved_stats": {
+      "easy": 0,
+      "medium": 0,
+      "hard": 0,
+      "total": 0
+    },
+    "current_rating": 0,
+    "contest_504": 0,
+    "contest_date_inferred": false
+  },
+  {
+    "row": 20,
+    "leetcode_id": "EDKrBdaj9w",
+    "solved_stats": {
+      "easy": 0,
+      "medium": 0,
+      "hard": 0,
+      "total": 0
+    },
+    "current_rating": 0,
+    "contest_504": 0,
+    "contest_date_inferred": false
+  },
+  {
+    "row": 21,
+    "leetcode_id": "Ananthu00700",
+    "solved_stats": {
+      "easy": 27,
+      "medium": 47,
+      "hard": 17,
+      "total": 91
+    },
+    "current_rating": 1500.0,
+    "contest_504": 2,
+    "contest_date_inferred": true
+  },
+  {
+    "row": 22,
+    "leetcode_id": "vasanth_cit",
+    "solved_stats": {
+      "easy": 47,
+      "medium": 53,
+      "hard": 21,
+      "total": 121
+    },
+    "current_rating": 1500.0,
+    "contest_504": 3,
+    "contest_date_inferred": true
+  },
+  {
+    "row": 23,
+    "leetcode_id": "SreeveniPA",
+    "solved_stats": {
+      "easy": 51,
+      "medium": 53,
+      "hard": 20,
+      "total": 124
+    },
+    "current_rating": 1500.0,
+    "contest_504": 2,
+    "contest_date_inferred": true
+  },
+  {
+    "row": 24,
+    "leetcode_id": "FarishaKR",
+    "solved_stats": {
+      "easy": 40,
+      "medium": 61,
+      "hard": 19,
+      "total": 120
+    },
+    "current_rating": 1500.0,
+    "contest_504": 2,
+    "contest_date_inferred": true
+  },
+  {
+    "row": 25,
+    "leetcode_id": "SnehaLakra",
+    "solved_stats": {
+      "easy": 46,
+      "medium": 55,
+      "hard": 14,
+      "total": 115
+    },
+    "current_rating": 0,
+    "contest_504": 0,
+    "contest_date_inferred": false
+  },
+  {
+    "row": 26,
+    "leetcode_id": "Sinduja789",
+    "solved_stats": {
+      "easy": 43,
+      "medium": 71,
+      "hard": 14,
+      "total": 128
+    },
+    "current_rating": 1500.0,
+    "contest_504": 2,
+    "contest_date_inferred": true
+  },
+  {
+    "row": 27,
+    "leetcode_id": "Manisha@01022002",
+    "solved_stats": {
+      "easy": 0,
+      "medium": 0,
+      "hard": 0,
+      "total": 0
+    },
+    "current_rating": 0,
+    "contest_504": 0,
+    "contest_date_inferred": false
+  },
+  {
+    "row": 28,
+    "leetcode_id": "pavithraraom",
+    "solved_stats": {
+      "easy": 58,
+      "medium": 49,
+      "hard": 23,
+      "total": 130
+    },
+    "current_rating": 0,
+    "contest_504": 2,
+    "contest_date_inferred": true
+  },
+  {
+    "row": 29,
+    "leetcode_id": "tharmalingamv",
+    "solved_stats": {
+      "easy": 46,
+      "medium": 51,
+      "hard": 8,
+      "total": 105
+    },
+    "current_rating": 0,
+    "contest_504": 1,
+    "contest_date_inferred": true
+  },
+  {
+    "row": 30,
+    "leetcode_id": "Jivabharathi17",
+    "solved_stats": {
+      "easy": 0,
+      "medium": 0,
+      "hard": 0,
+      "total": 0
+    },
+    "current_rating": 0,
+    "contest_504": 0,
+    "contest_date_inferred": false
+  },
+  {
+    "row": 31,
+    "leetcode_id": "hemanagarathnam",
+    "solved_stats": {
+      "easy": 0,
+      "medium": 0,
+      "hard": 0,
+      "total": 0
+    },
+    "current_rating": 0,
+    "contest_504": 0,
+    "contest_date_inferred": false
+  },
+  {
+    "row": 32,
+    "leetcode_id": "kayalvizhivcse",
+    "solved_stats": {
+      "easy": 37,
+      "medium": 72,
+      "hard": 21,
+      "total": 130
+    },
+    "current_rating": 0,
+    "contest_504": 1,
+    "contest_date_inferred": true
+  },
+  {
+    "row": 33,
+    "leetcode_id": "ManishkumarG",
+    "solved_stats": {
+      "easy": 10,
+      "medium": 10,
+      "hard": 2,
+      "total": 22
+    },
+    "current_rating": 0,
+    "contest_504": 0,
+    "contest_date_inferred": false
+  },
+  {
+    "row": 34,
+    "leetcode_id": "dhanya_ramesh",
+    "solved_stats": {
+      "easy": 44,
+      "medium": 41,
+      "hard": 33,
+      "total": 118
+    },
+    "current_rating": 0,
+    "contest_504": 0,
+    "contest_date_inferred": false
+  },
+  {
+    "row": 35,
+    "leetcode_id": "Gopigab",
+    "solved_stats": {
+      "easy": 29,
+      "medium": 32,
+      "hard": 9,
+      "total": 70
+    },
+    "current_rating": 0,
+    "contest_504": 0,
+    "contest_date_inferred": false
+  },
+  {
+    "row": 36,
+    "leetcode_id": "0hRJUzoVXp",
+    "solved_stats": {
+      "easy": 31,
+      "medium": 82,
+      "hard": 26,
+      "total": 139
+    },
+    "current_rating": 0,
+    "contest_504": 4,
+    "contest_date_inferred": true
+  },
+  {
+    "row": 37,
+    "leetcode_id": "SwathiL",
+    "solved_stats": {
+      "easy": 0,
+      "medium": 0,
+      "hard": 0,
+      "total": 0
+    },
+    "current_rating": 0,
+    "contest_504": 0,
+    "contest_date_inferred": false
+  },
+  {
+    "row": 38,
+    "leetcode_id": "DEVSRI S",
+    "solved_stats": {
+      "easy": 0,
+      "medium": 0,
+      "hard": 0,
+      "total": 0
+    },
+    "current_rating": 0,
+    "contest_504": 0,
+    "contest_date_inferred": false
+  },
+  {
+    "row": 39,
+    "leetcode_id": "RajeshR0206",
+    "solved_stats": {
+      "easy": 38,
+      "medium": 43,
+      "hard": 14,
+      "total": 95
+    },
+    "current_rating": 0,
+    "contest_504": 0,
+    "contest_date_inferred": false
+  },
+  {
+    "row": 40,
+    "leetcode_id": "AnithaP123",
+    "solved_stats": {
+      "easy": 7,
+      "medium": 14,
+      "hard": 2,
+      "total": 23
+    },
+    "current_rating": 0,
+    "contest_504": 0,
+    "contest_date_inferred": false
+  },
+  {
+    "row": 41,
+    "leetcode_id": "Haripriyalakshmanan",
+    "solved_stats": {
+      "easy": 19,
+      "medium": 43,
+      "hard": 16,
+      "total": 78
+    },
+    "current_rating": 0,
+    "contest_504": 2,
+    "contest_date_inferred": true
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "total_rows": 41,
+  "total_columns": 8,
+  "headers_sample": [
+    [
+      "S. NO",
+      "Name",
+      "LeetCode ID",
+      "Problems",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "Easy",
+      "Medium",
+      "Hard",
+      "Total",
+      "Rank"
+    ],
+    [
+      "1",
+      "Mr Dinesh K",
+      "Dineshorton",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "2",
+      "Mrs Hemalatha R",
+      "HEMA_CIT",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "3",
+      "Mr Manikandan S",
+      "Bellcit",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "date_like_columns": [],
+  "data_start_row": 12,
+  "student_count": 30
+}

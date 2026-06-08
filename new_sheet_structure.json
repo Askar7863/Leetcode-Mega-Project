@@ -1,0 +1,193 @@
+{
+  "total_rows": 165,
+  "total_columns": 25,
+  "headers": [
+    [
+      "",
+      "",
+      "",
+      "WEEK 1",
+      "",
+      "WEEK 2",
+      "",
+      "WEEK 3",
+      "",
+      "WEEK 4",
+      "",
+      "WEEK 5",
+      "",
+      "WEEK 6",
+      "",
+      "WEEK 7",
+      "",
+      "WEEK 8",
+      "",
+      "WEEK 9",
+      "",
+      "WEEK 10",
+      "",
+      "WEEK 11",
+      ""
+    ],
+    [
+      "Register number",
+      "Name",
+      "Leetcode Id",
+      "Problem solved in this week",
+      "Leetcode score",
+      "Problem solved in this week",
+      "Leetcode score",
+      "Problem solved in this week",
+      "Leetcode score",
+      "Problem solved in this week",
+      "Leetcode score",
+      "Problem solved in this week",
+      "Leetcode score",
+      "Problem solved in this week",
+      "Leetcode score",
+      "Problem solved in this week",
+      "Leetcode score",
+      "Problem solved in this week",
+      "Leetcode score",
+      "Problem solved in this week",
+      "Leetcode score",
+      "Problem solved in this week",
+      "Leetcode score",
+      "Problem solved in this week",
+      "Leetcode score"
+    ],
+    [
+      "23AD001",
+      "A S THARUN AADHITIYA",
+      "tharun_2k5",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "23AD002",
+      "ABINAYA R",
+      "Abinaya1_R",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "23AD003",
+      "ABISHEK R",
+      "ABISHEK_R_05",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "week_columns": {
+    "WEEK 1": {
+      "row": 1,
+      "col": 4
+    },
+    "WEEK 2": {
+      "row": 1,
+      "col": 6
+    },
+    "WEEK 3": {
+      "row": 1,
+      "col": 8
+    },
+    "WEEK 4": {
+      "row": 1,
+      "col": 10
+    },
+    "WEEK 5": {
+      "row": 1,
+      "col": 12
+    },
+    "WEEK 6": {
+      "row": 1,
+      "col": 14
+    },
+    "WEEK 7": {
+      "row": 1,
+      "col": 16
+    },
+    "WEEK 8": {
+      "row": 1,
+      "col": 18
+    },
+    "WEEK 9": {
+      "row": 1,
+      "col": 20
+    },
+    "WEEK 10": {
+      "row": 1,
+      "col": 22
+    },
+    "WEEK 11": {
+      "row": 1,
+      "col": 24
+    },
+    "Problem solved in this week": {
+      "row": 2,
+      "col": 4
+    }
+  },
+  "data_start_row": 2,
+  "student_count": 163
+}

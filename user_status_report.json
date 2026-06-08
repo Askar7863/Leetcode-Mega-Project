@@ -1,0 +1,263 @@
+{
+  "scan_date": "2026-01-29T15:22:48.288860",
+  "inactive_threshold_days": 60,
+  "summary": {
+    "total_users": 335,
+    "invalid_count": 3,
+    "inactive_count": 33,
+    "active_count": 299
+  },
+  "invalid_users": [
+    {
+      "row_index": 164,
+      "name": "MANISH KUMAR CHANDRA KUMAR",
+      "leetcode_id": "ManishMC",
+      "reason": "Connection error"
+    },
+    {
+      "row_index": 165,
+      "name": "MANISH R",
+      "leetcode_id": "manishr82",
+      "reason": "Connection error"
+    },
+    {
+      "row_index": 166,
+      "name": "MANOBALA K",
+      "leetcode_id": "Mano_Krish",
+      "reason": "Connection error"
+    }
+  ],
+  "inactive_users": [
+    {
+      "row_index": 20,
+      "name": "AKSHAYA I",
+      "leetcode_id": "Akshaya450",
+      "last_submission": "2025-10-25",
+      "days_inactive": 95
+    },
+    {
+      "row_index": 33,
+      "name": "ARVINDHAN S M",
+      "leetcode_id": "Arv+D25+C2:D32",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 39,
+      "name": "ATHUZHAI N H",
+      "leetcode_id": "1812",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 44,
+      "name": "BALAMURUGAN K",
+      "leetcode_id": "Monkey_D_Bala",
+      "last_submission": "2025-09-07",
+      "days_inactive": 144
+    },
+    {
+      "row_index": 45,
+      "name": "BARNABA SUSITH W",
+      "leetcode_id": "barnabasusith",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 46,
+      "name": "BASUPATHAN S",
+      "leetcode_id": "Basupathan",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 71,
+      "name": "DHRUV T S",
+      "leetcode_id": "realDhruv",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 74,
+      "name": "DIVYA M",
+      "leetcode_id": "divya0m",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 79,
+      "name": "FELIX JOHNSON",
+      "leetcode_id": "Felix-03",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 80,
+      "name": "FINOJIN BEN SELVA",
+      "leetcode_id": "finojin",
+      "last_submission": "2025-08-17",
+      "days_inactive": 165
+    },
+    {
+      "row_index": 96,
+      "name": "HARISH R",
+      "leetcode_id": "Harish369R",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 101,
+      "name": "HARSHITASREE V",
+      "leetcode_id": "harshitasree",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 102,
+      "name": "HEMALATHA M",
+      "leetcode_id": "Hema_lathamurali",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 104,
+      "name": "INFANT PATRICK I",
+      "leetcode_id": "Infant_Patrick_0105",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 106,
+      "name": "J NITESH KUMAR",
+      "leetcode_id": "Niteshkumar_114",
+      "last_submission": "2025-07-06",
+      "days_inactive": 207
+    },
+    {
+      "row_index": 141,
+      "name": "KISHORE S",
+      "leetcode_id": "KishoreX19",
+      "last_submission": "2025-07-20",
+      "days_inactive": 193
+    },
+    {
+      "row_index": 149,
+      "name": "LINKESHAN G",
+      "leetcode_id": "linkeshan g",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 151,
+      "name": "LOKESH S",
+      "leetcode_id": "Lokeshmorrow",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 161,
+      "name": "MADHUMITHA N",
+      "leetcode_id": "madhu2327",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 163,
+      "name": "MANGA HARI PRIYA",
+      "leetcode_id": "Haripriya_manga",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 167,
+      "name": "MEGHANANDH G",
+      "leetcode_id": "OCXOlwVxuM",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 173,
+      "name": "MOHAMMED RIYAN H",
+      "leetcode_id": "QuantaBoy",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 186,
+      "name": "NANDHINI R",
+      "leetcode_id": "nandhiniiraju",
+      "last_submission": "2025-09-28",
+      "days_inactive": 122
+    },
+    {
+      "row_index": 191,
+      "name": "NAVEEN KUMAR R",
+      "leetcode_id": "progress",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 205,
+      "name": "PRADHESH P",
+      "leetcode_id": "progress",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 216,
+      "name": "PREETHI SRI S",
+      "leetcode_id": "Preethi_1126",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 220,
+      "name": "PRIYA K",
+      "leetcode_id": "Priyakannan",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 227,
+      "name": "RABIN SEDHAI",
+      "leetcode_id": "Rabin_sdhi",
+      "last_submission": "2025-08-10",
+      "days_inactive": 172
+    },
+    {
+      "row_index": 233,
+      "name": "RAMYASREE K",
+      "leetcode_id": "ramyasreekannan",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 261,
+      "name": "SANJAY R",
+      "leetcode_id": "sanjayR-25",
+      "last_submission": "2025-08-17",
+      "days_inactive": 165
+    },
+    {
+      "row_index": 266,
+      "name": "SASWIN RUPESH P",
+      "leetcode_id": "saswinrupesh_cona",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    },
+    {
+      "row_index": 280,
+      "name": "SHRIRAM SHARAN V",
+      "leetcode_id": "shriramsharan2",
+      "last_submission": "2025-10-05",
+      "days_inactive": 116
+    },
+    {
+      "row_index": 291,
+      "name": "SUDHARSANAN K",
+      "leetcode_id": "SUDHARSANAN19",
+      "last_submission": "Never",
+      "days_inactive": "N/A"
+    }
+  ]
+}

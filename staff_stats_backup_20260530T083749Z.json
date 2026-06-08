@@ -1,0 +1,411 @@
+[
+  {
+    "row": 3,
+    "username": "Dineshorton",
+    "stats": {
+      "easy": 12,
+      "medium": 38,
+      "hard": 12,
+      "total": 62,
+      "rating": null
+    }
+  },
+  {
+    "row": 4,
+    "username": "HEMA_CIT",
+    "stats": {
+      "easy": 60,
+      "medium": 61,
+      "hard": 20,
+      "total": 141,
+      "rating": null
+    }
+  },
+  {
+    "row": 5,
+    "username": "Bellcit",
+    "stats": {
+      "error": "alpha_solved_error: 429 Client Error: Too Many Requests for url: https://alfa-leetcode-api.onrender.com/Bellcit/solved"
+    }
+  },
+  {
+    "row": 6,
+    "username": "mkgopi",
+    "stats": {
+      "easy": 42,
+      "medium": 86,
+      "hard": 22,
+      "total": 150,
+      "rating": null
+    }
+  },
+  {
+    "row": 7,
+    "username": "rajaganesh784",
+    "stats": {
+      "easy": 52,
+      "medium": 85,
+      "hard": 26,
+      "total": 163,
+      "rating": null
+    }
+  },
+  {
+    "row": 8,
+    "username": "ddineshd",
+    "stats": {
+      "easy": 98,
+      "medium": 31,
+      "hard": 7,
+      "total": 136,
+      "rating": null
+    }
+  },
+  {
+    "row": 9,
+    "username": "YMLy3bylqQ",
+    "stats": {
+      "error": "alpha_solved_error: 429 Client Error: Too Many Requests for url: https://alfa-leetcode-api.onrender.com/YMLy3bylqQ/solved"
+    }
+  },
+  {
+    "row": 10,
+    "username": "Nivetha_panneer",
+    "stats": {
+      "easy": 72,
+      "medium": 42,
+      "hard": 11,
+      "total": 125,
+      "rating": null
+    }
+  },
+  {
+    "row": 11,
+    "username": "Saraswathy_1991",
+    "stats": {
+      "easy": 72,
+      "medium": 45,
+      "hard": 14,
+      "total": 131,
+      "rating": null
+    }
+  },
+  {
+    "row": 12,
+    "username": "dharani_124",
+    "stats": {
+      "easy": 56,
+      "medium": 63,
+      "hard": 10,
+      "total": 129,
+      "rating": null
+    }
+  },
+  {
+    "row": 13,
+    "username": "96cuHU808y",
+    "stats": {
+      "easy": 79,
+      "medium": 70,
+      "hard": 18,
+      "total": 167,
+      "rating": null
+    }
+  },
+  {
+    "row": 14,
+    "username": "Anju_Kirmi",
+    "stats": {
+      "easy": 114,
+      "medium": 36,
+      "hard": 16,
+      "total": 166,
+      "rating": null
+    }
+  },
+  {
+    "row": 15,
+    "username": "rajapriyas",
+    "stats": {
+      "easy": 59,
+      "medium": 29,
+      "hard": 5,
+      "total": 93,
+      "rating": null
+    }
+  },
+  {
+    "row": 16,
+    "username": "sakthivelv_cit",
+    "stats": {
+      "easy": 32,
+      "medium": 60,
+      "hard": 22,
+      "total": 114,
+      "rating": null
+    }
+  },
+  {
+    "row": 17,
+    "username": "srigurubaghuvelad",
+    "stats": {
+      "easy": 42,
+      "medium": 22,
+      "hard": 8,
+      "total": 72,
+      "rating": null
+    }
+  },
+  {
+    "row": 18,
+    "username": "3ZYx5j5JpR",
+    "stats": {
+      "easy": 28,
+      "medium": 69,
+      "hard": 20,
+      "total": 117,
+      "rating": null
+    }
+  },
+  {
+    "row": 19,
+    "username": "vHuwUyzaG8",
+    "stats": {
+      "easy": 0,
+      "medium": 0,
+      "hard": 0,
+      "total": 0,
+      "rating": null
+    }
+  },
+  {
+    "row": 20,
+    "username": "EDKrBdaj9w",
+    "stats": {
+      "easy": 0,
+      "medium": 0,
+      "hard": 0,
+      "total": 0,
+      "rating": null
+    }
+  },
+  {
+    "row": 21,
+    "username": "Ananthu00700",
+    "stats": {
+      "easy": 26,
+      "medium": 46,
+      "hard": 16,
+      "total": 88,
+      "rating": null
+    }
+  },
+  {
+    "row": 22,
+    "username": "vasanth_cit",
+    "stats": {
+      "easy": 46,
+      "medium": 50,
+      "hard": 20,
+      "total": 116,
+      "rating": null
+    }
+  },
+  {
+    "row": 23,
+    "username": "SreeveniPA",
+    "stats": {
+      "easy": 50,
+      "medium": 52,
+      "hard": 20,
+      "total": 122,
+      "rating": null
+    }
+  },
+  {
+    "row": 24,
+    "username": "FarishaKR",
+    "stats": {
+      "easy": 39,
+      "medium": 57,
+      "hard": 18,
+      "total": 114,
+      "rating": null
+    }
+  },
+  {
+    "row": 25,
+    "username": "SnehaLakra",
+    "stats": {
+      "easy": 41,
+      "medium": 55,
+      "hard": 14,
+      "total": 110,
+      "rating": null
+    }
+  },
+  {
+    "row": 26,
+    "username": "Sinduja789",
+    "stats": {
+      "easy": 37,
+      "medium": 70,
+      "hard": 13,
+      "total": 120,
+      "rating": null
+    }
+  },
+  {
+    "row": 27,
+    "username": "Manisha@01022002",
+    "stats": {
+      "easy": 0,
+      "medium": 0,
+      "hard": 0,
+      "total": 0,
+      "rating": null
+    }
+  },
+  {
+    "row": 28,
+    "username": "pavithraraom",
+    "stats": {
+      "error": "alpha_solved_error: 429 Client Error: Too Many Requests for url: https://alfa-leetcode-api.onrender.com/pavithraraom/solved"
+    }
+  },
+  {
+    "row": 29,
+    "username": "tharmalingamv",
+    "stats": {
+      "easy": 45,
+      "medium": 51,
+      "hard": 8,
+      "total": 104,
+      "rating": null
+    }
+  },
+  {
+    "row": 30,
+    "username": "Jivabharathi17",
+    "stats": {
+      "error": "alpha_solved_error: 429 Client Error: Too Many Requests for url: https://alfa-leetcode-api.onrender.com/Jivabharathi17/solved"
+    }
+  },
+  {
+    "row": 31,
+    "username": "hemanagarathnam",
+    "stats": {
+      "easy": 0,
+      "medium": 0,
+      "hard": 0,
+      "total": 0,
+      "rating": null
+    }
+  },
+  {
+    "row": 32,
+    "username": "kayalvizhivcse",
+    "stats": {
+      "easy": 33,
+      "medium": 69,
+      "hard": 21,
+      "total": 123,
+      "rating": null
+    }
+  },
+  {
+    "row": 33,
+    "username": "ManishkumarG",
+    "stats": {
+      "easy": 10,
+      "medium": 10,
+      "hard": 2,
+      "total": 22,
+      "rating": null
+    }
+  },
+  {
+    "row": 34,
+    "username": "dhanya_ramesh",
+    "stats": {
+      "easy": 43,
+      "medium": 41,
+      "hard": 33,
+      "total": 117,
+      "rating": null
+    }
+  },
+  {
+    "row": 35,
+    "username": "Gopigab",
+    "stats": {
+      "easy": 29,
+      "medium": 32,
+      "hard": 9,
+      "total": 70,
+      "rating": null
+    }
+  },
+  {
+    "row": 36,
+    "username": "0hRJUzoVXp",
+    "stats": {
+      "easy": 30,
+      "medium": 80,
+      "hard": 25,
+      "total": 135,
+      "rating": null
+    }
+  },
+  {
+    "row": 37,
+    "username": "SwathiL",
+    "stats": {
+      "easy": 0,
+      "medium": 0,
+      "hard": 0,
+      "total": 0,
+      "rating": null
+    }
+  },
+  {
+    "row": 38,
+    "username": "DEVSRI S",
+    "stats": {
+      "easy": 0,
+      "medium": 0,
+      "hard": 0,
+      "total": 0,
+      "rating": null
+    }
+  },
+  {
+    "row": 39,
+    "username": "RajeshR0206",
+    "stats": {
+      "easy": 37,
+      "medium": 41,
+      "hard": 14,
+      "total": 92,
+      "rating": null
+    }
+  },
+  {
+    "row": 40,
+    "username": "AnithaP123",
+    "stats": {
+      "error": "alpha_solved_error: 429 Client Error: Too Many Requests for url: https://alfa-leetcode-api.onrender.com/AnithaP123/solved"
+    }
+  },
+  {
+    "row": 41,
+    "username": "Haripriyalakshmanan",
+    "stats": {
+      "easy": 17,
+      "medium": 40,
+      "hard": 15,
+      "total": 72,
+      "rating": null
+    }
+  }
+]
